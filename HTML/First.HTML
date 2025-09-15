@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>School Info — My School</title>
+  <style>
+    :root{font-family: Inter, system-ui, Arial, sans-serif;color:#111}
+    body{margin:0;background:#f6f8fa}
+    header{background:linear-gradient(90deg,#2b6cb0,#2c7a7b);color:white;padding:28px 20px}
+    .container{max-width:980px;margin:20px auto;padding:0 16px}
+    h1{margin:0;font-size:26px}
+    .top-row{display:flex;gap:16px;align-items:center;justify-content:space-between;margin-top:10px}
+    .card{background:white;border-radius:10px;padding:16px;box-shadow:0 6px 18px rgba(10,20,30,0.06);margin-bottom:18px}
+    .grid{display:grid;grid-template-columns:1fr 360px;gap:16px}
+    .info p{margin:8px 0}
+    .teachers-list,.staff-list{display:flex;flex-direction:column;gap:10px}
+    .teacher,.staff{display:flex;gap:12px;align-items:center;padding:10px;border-radius:8px;border:1px solid #eef2f6}
+    .avatar{width:56px;height:56px;border-radius:8px;background:#cbd5e1;display:flex;align-items:center;justify-content:center;font-weight:700;color:#1a202c}
+    img.school-photo{width:100%;border-radius:12px;margin:8px 0}
+    label{display:block;font-size:13px;margin-bottom:6px;color:#4a5568}
+    input,textarea{width:100%;padding:8px;border-radius:8px;border:1px solid #e2e8f0}
+    button{background:#2b6cb0;color:white;border:0;padding:8px 12px;border-radius:8px;cursor:pointer}
+    .muted{color:#718096;font-size:13px}
+    .small{font-size:13px}
+    footer{margin:30px 0;text-align:center;color:#718096}
+    @media(max-width:880px){.grid{grid-template-columns:1fr} .top-row{flex-direction:column;align-items:flex-start}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>My School — School Information Portal</h1>
+      <div class="top-row">
+        <div class="muted">Information about school</div>
+        <div class="muted">Updated: <span id="updatedAt">--</span></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Brief Introduction</h2>
+      <img src="school1.jpg" alt="School Building" height="400px" breadth="200px" class="school-photo">
+      <p>The school is located in foothills of Chilakmari forest about ten kilometers from district headquarter Kupwara. The school has 
+        been catering to educational needs of people of the area for almost six decades. The school has good and property fenced campus having adequate facilities.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Principal’s Message</h2>
+      <img src="principal.jpg" alt="Principal" class="school-photo">
+      <p></strong></p>Allah makes use of meams to produce a benevolent effect.Creation or up gradation of school along with group of teachers there itself revolves round a positive preposition. --Dr. Zahoor Ahmad Mir (Principal)</p>
+    </section>
+
+    <section class="card">
+      <h2>School Details</h2>
+      <p><strong>Name:</strong> Government Boys Higher Secondary school Laderwan Kupwara</p>
+      <p><strong>Address:</strong> Laderwan, Laderwan Road, Kupwara</p>
+      <p><strong>Phone:</strong> +91 98765 43210</p>
+      <p><strong>Email:</strong> bhssladewab121@gmail.com</p>
+      <p><strong>Established:</strong> 1993</p>
+      <p><strong>Principal:</strong> Dr. Zahoor Ahmed Mir</p>
+    </section>
+
+    <section class="card">
+      <h2>Facilities</h2>
+      <ul>
+        <li>Library</li>
+        <li>Computer Lab</li>
+        <li>Playground</li>
+        <li>Science Labs</li>
+        <li>Auditorium</li>
+        <li>School canteen</li>
+        <li>plumbing lab</li>
+        <li>Sports facilities (Cricket, Football, Volleyball)</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Streams / Subjects Available</h2>
+      <ul>
+        <li>Science (Physics, Chemistry, Biology, Maths, English)</li>
+        <li>Additional (Env. Science, IT, Plumbing, Maths)</li>
+        <li>Arts (History, Political Science, English, Urdu, Education )</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Admission Procedure</h2>
+      <ol>
+        <p>Admission process from 9th to 12th is governed by the rules and regulation laid down by the department from time to time.</p>
+        <li>Collect admission form from school office.</li>
+        <li>Required documents:
+            <ul>
+                <li>Original Provisional certificate</li>
+                <li>Character certificate from previous school</li>
+                <li>Attested copy of Adhaar card</li>
+                <li>Attested copy of Ration Card (only BPL and AAY candidates)</li>
+                <li>Bank Account number</li>
+                <li>Working mobile No. of parents</li>
+            </ul>
+        <li>Submit form and registration fees.</li>
+        
+      </ol>
+    </section>
+
+    <section class="card">
+      <h2>Teaching Faculty</h2>
+      <div class="teachers-list">
+        <div class="teacher"><div class="avatar">RK</div><div><strong>Mr.Pir Mohammad Farooq</strong><br><span class="muted">Physics</span></div></div>
+        <div class="teacher"><div class="avatar">PS</div><div><strong>Mr.Bashir Ahmad Pir</strong><br><span class="muted">Zoology</span></div></div>
+        <div class="teacher"><div class="avatar">SV</div><div><strong>Mtr.Saja Bano</strong><br><span class="muted">Political Science</span></div></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Non-Teaching Staff</h2>
+      <div class="staff-list">
+        <div class="staff"><div class="avatar">AK</div><div><strong>Nazir Ahmad Lone</strong><br><span class="muted">Sr.Asstt</span></div></div>
+        <div class="staff"><div class="avatar">MS</div><div><strong>Haleema Bani</strong><br><span class="muted">Lab Assistant</span></div></div>
+        <div class="staff"><div class="avatar">RS</div><div><strong>Zeenat Sofi</strong><br><span class="muted">Class iv</span></div></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Physical Education Faculty</h2>
+      <div class="staff-list">
+        <div class="staff"><div class="avatar">VK</div><div><strong>Mushtaq A Masoodi.</strong><br><span class="muted">PEM</span></div></div>
+        <div class="staff"><div class="avatar">NP</div><div><strong>Javid U Rahman.</strong><br><span class="muted">PET</span></div></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>School Committees</h2>
+      <ul>
+        <li>Discipline Committee</li>
+        <li>Examination Committee</li>
+        <li>Cultural Committee</li>
+        <li>Sports Committee</li>
+        <li>Health & Safety Committee</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p class="muted">© <span id="footerYear"></span> My School — All Rights Reserved</p>
+      <p class="muted"><span id="footerYear"></span>Created by Lone Tahseen</p>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById('updatedAt').textContent = new Date().toLocaleString();
+    document.getElementById('footerYear').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
